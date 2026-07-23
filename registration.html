@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<head>
+    <title>REGISTRATION FORM</title>
+    <script>
+        function show()
+        {
+            var name=document.getElementById("username").value;
+            var age=document.getElementById("age").value;
+            var gmail=document.getElementById("gmail").value;
+            if(name&&age&&gmail)
+           { 
+               document.getElementById("one").innerText="Registered";
+               document.getElementById("two").innerText="NAME:"+name+"\nAGE:"+age+"\nGMAIL:"+gmail;
+           }
+            else
+               document.getElementById("one").innerText="Not Registered";
+        }
+    </script>
+</head>
+<body>
+    <form>
+        <center> 
+            <H2>REGISTRATION FORM</H2>
+            <img src="logo.png" height="100"><br><br><br>
+            <label>username</label><input type="text" id="username" size="30"><br><br><br>
+            <label>age</label><input type="text" id="age" size="30"><br><br><br>
+            <label>gmail</label><input type="text" id="gmail" size="30"><br><br><br>
+            <input type="button" value="submit" onclick="show()">
+            <input type="button" value="reset">
+        </center>
+    </form>
+    <center>
+       <p id="one"></p>
+       <br><br><br>
+       <p id="two"></p>
+    </center>
+</body>
+</html>
